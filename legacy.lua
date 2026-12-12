@@ -1,5 +1,5 @@
 -- This file contains functions to convert from
--- the old areas format and other compatability code.
+-- the old areas format and other compatibility code.
 local S = minetest.get_translator("areas")
 
 minetest.register_chatcommand("legacy_load_areas", {
